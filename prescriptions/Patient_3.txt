@@ -1,0 +1,33 @@
+
+======= Prescription Details =======
+Prescription ID: 1
+Doctor: Dr. Biman Kanti Roy
+Patient: Souvik Jha
+Diagnosis: Nerve blockage in right wrist
+Medicines:
+- Pregabalin
+- Gabapentin
+Issued On: 2025-07-19 12:35:57
+================================
+
+======= Prescription Details =======
+Prescription ID: 2
+Doctor: Dr. Prabhat Bhattacharyya
+Patient: Souvik Jha
+Diagnosis: Slight pain in the left ankle due to sprain
+Medicines:
+- Apply Move twice a day
+Issued On: 2025-07-19 12:39:09
+================================
+
+======= Prescription Details =======
+Prescription ID: 1
+Doctor: Dr. Abhijeet Chowdhury
+Patient: Souvik Jha
+Diagnosis: Burning sensation in the upper stomach.
+Medicines:
+- Femocid 40(one each morning before food)
+- Pan D(on Sundays)
+Issued On: 2025-07-19 20:06:14
+================================
+

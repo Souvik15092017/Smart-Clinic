@@ -1,0 +1,12 @@
+======= Prescription Details =======
+Prescription ID: 3
+Doctor: Dr. Abhijeet Chowdhury
+Patient: Achintya Misra
+Diagnosis: Stomach pain and Vomiting
+Medicines:
+- Livotone(2 capsules everyday for 1 month)
+- Pan D(once every morning for 2 months)
+- Have food full of green leafy Vegetables
+Issued On: 2025-07-19 20:14:44
+================================
+

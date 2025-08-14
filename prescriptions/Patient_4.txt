@@ -1,0 +1,11 @@
+======= Prescription Details =======
+Prescription ID: 2
+Doctor: Dr. Abhijeet Chowdhury
+Patient: Shreyosee Chowdhury
+Diagnosis: Constipation and blood in stool
+Medicines:
+- Softovac(once at night for 1 week)
+- Pan D(everyday morning)
+Issued On: 2025-07-19 20:12:25
+================================
+
